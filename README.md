@@ -40,6 +40,21 @@ graphs/
 notes/
 ```
 
+## 📚 Resources
+
+- NeetCode
+- LeetCode
+- GeeksforGeeks
+- Python Documentation
+
+---
+
+## 🤝 Connect with Me
+
+- LinkedIn: https://www.linkedin.com/in/awwal-adepoju-498a41308/
+- Medium: (Coming Soon)
+- X (Twitter): @D_DataAlchemist
+
 ## Progress
 
 Started: July 2026 🚀
